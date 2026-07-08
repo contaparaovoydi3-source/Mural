@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Pequeno Mural",
+  "description": "Um aplicativo elegante que revela uma surpresa especial chamada Pequeno Mural após verificação de senha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
